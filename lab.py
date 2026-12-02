@@ -122,9 +122,11 @@ def run_in_host(host: Host, args: list[str], timeout: float) -> str:
     with host.popen(args, text=True, env={**os.environ, "LC_ALL": "C"}) as process:
         try:
             output, errors = process.communicate(timeout=timeout)
-        except subprocess.TimeoutExpired as error:
+        except (subprocess.TimeoutExpired, KeyboardInterrupt) as error:
             process.kill()
             process.communicate()
+            if isinstance(error, KeyboardInterrupt):
+                raise
             raise ProbeError(f"{args[0]} exceeded its {timeout:g}-second timeout") from error
 
         if process.returncode:
