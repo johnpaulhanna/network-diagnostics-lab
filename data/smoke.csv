@@ -1,0 +1,5 @@
+batch_id,run_id,condition,delay_ms,configured_loss_pct,rate_mbps,streams,median_rtt_ms,measured_loss_pct,receiver_mbps,retransmissions
+smoke,smoke-01,healthy,0,0,50,1,0.056,0.0,47.744841,0
+smoke,smoke-02,delay,25,0,50,1,29.95,0.0,47.330073,0
+smoke,smoke-03,loss,0,4,50,1,0.0725,8.0,24.626844,884
+smoke,smoke-04,bandwidth,0,0,20,1,0.063,0.0,19.029935,0

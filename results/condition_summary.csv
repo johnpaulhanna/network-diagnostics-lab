@@ -1,0 +1,13 @@
+phase,condition,run_count,mean_run_median_rtt_ms,mean_measured_loss_pct,mean_receiver_mbps,mean_retransmissions
+training,bandwidth,16,0.164,0.0,14.232,0.0
+training,delay,16,41.75,0.0,47.012,0.0
+training,healthy,16,0.111,0.0,47.672,0.31
+training,loss,16,0.105,6.75,26.669,1311.5
+heldout,bandwidth,8,0.188,0.0,14.229,0.0
+heldout,delay,8,42.063,0.0,47.024,0.0
+heldout,healthy,8,0.115,0.0,47.701,0.0
+heldout,loss,8,0.115,6.25,25.272,1215.63
+challenge,bandwidth,6,0.119,0.0,33.36,0.0
+challenge,delay,6,15.142,0.0,47.574,0.33
+challenge,healthy,6,0.106,0.0,47.659,0.0
+challenge,loss,6,0.112,2.333,46.042,793.0

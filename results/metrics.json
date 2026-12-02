@@ -1,0 +1,180 @@
+{
+  "profile": "full",
+  "labels": [
+    "healthy",
+    "delay",
+    "loss",
+    "bandwidth"
+  ],
+  "features": [
+    "median_rtt_ms",
+    "measured_loss_pct",
+    "receiver_mbps",
+    "retransmissions"
+  ],
+  "train_batches": [
+    "1",
+    "2",
+    "3",
+    "4"
+  ],
+  "test_batches": [
+    "5",
+    "6"
+  ],
+  "train_runs": 64,
+  "heldout": {
+    "runs": 32,
+    "example": {
+      "kind": "misclassification",
+      "batch_id": "5",
+      "run_id": "5-03",
+      "condition": "loss",
+      "delay_ms": 0.0,
+      "configured_loss_pct": 4.0,
+      "rate_mbps": 50.0,
+      "streams": 4,
+      "median_rtt_ms": 0.117,
+      "measured_loss_pct": 0.0,
+      "receiver_mbps": 47.55517,
+      "retransmissions": 1817,
+      "threshold_rule": "healthy",
+      "decision_tree": "loss"
+    },
+    "threshold_rule": {
+      "macro_f1": 0.9686274509803922,
+      "confusion_matrix": [
+        [
+          8,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          8,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          7,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          8
+        ]
+      ]
+    },
+    "decision_tree": {
+      "macro_f1": 1.0,
+      "confusion_matrix": [
+        [
+          8,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          8,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          8,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          8
+        ]
+      ]
+    }
+  },
+  "challenge": {
+    "runs": 24,
+    "example": {
+      "kind": "misclassification",
+      "batch_id": "challenge",
+      "run_id": "challenge-05",
+      "condition": "loss",
+      "delay_ms": 0.0,
+      "configured_loss_pct": 2.0,
+      "rate_mbps": 50.0,
+      "streams": 1,
+      "median_rtt_ms": 0.1255,
+      "measured_loss_pct": 0.0,
+      "receiver_mbps": 46.301374,
+      "retransmissions": 703,
+      "threshold_rule": "healthy",
+      "decision_tree": "loss"
+    },
+    "threshold_rule": {
+      "macro_f1": 0.6000000000000001,
+      "confusion_matrix": [
+        [
+          6,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          6,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          4,
+          0
+        ],
+        [
+          6,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "decision_tree": {
+      "macro_f1": 0.7478991596638656,
+      "confusion_matrix": [
+        [
+          6,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          6,
+          0
+        ],
+        [
+          5,
+          0,
+          0,
+          1
+        ]
+      ]
+    }
+  }
+}
